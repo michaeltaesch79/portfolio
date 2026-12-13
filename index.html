@@ -53,6 +53,44 @@
       <p class="section-sub">Click any card to open the live application.</p>
 
       <div class="cards">
+        <article class="card" role="link" tabindex="0" onclick="openProjectCard('https://games.taeschlabs.com/')" onkeydown="handleProjectCardKeydown(event, 'https://games.taeschlabs.com/')">
+          <div class="card-preview preview-games">
+            <div class="preview-screenshot">
+              <img
+                src="games-homepage/critter-convoy-gameplay.png"
+                alt="Critter Convoy gameplay on the Taesch Labs game shelf"
+                loading="lazy"
+                onerror="handleProjectCardImageError(this)"
+              />
+            </div>
+            <div class="preview-overlay">
+              <span class="preview-icon">&#127918;</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3 class="card-title">Taesch Labs Games</h3>
+              <span class="card-status live">Live</span>
+            </div>
+            <p class="card-desc">
+              A home for the games we build and play together. Browse the shelf and jump into
+              Critter Convoy, with more games to come.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Games</span>
+              <span class="tag">Family</span>
+              <span class="tag">Arcade</span>
+            </div>
+            <a
+              href="https://games.taeschlabs.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-card"
+              onclick="event.stopPropagation()"
+            >Open App -&gt;</a>
+          </div>
+        </article>
+
         <article class="card" role="link" tabindex="0" onclick="openProjectCard('https://dungeonanddragon.taeschlabs.com/')" onkeydown="handleProjectCardKeydown(event, 'https://dungeonanddragon.taeschlabs.com/')">
           <div class="card-preview preview-dungeon">
             <div class="preview-screenshot">
