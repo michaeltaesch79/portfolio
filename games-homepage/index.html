@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="The games we make and play at Taesch Labs." />
+    <title>Games — Taesch Labs</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="games.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="site-wrap">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Taesch Labs Games home"><span class="brand-symbol" aria-hidden="true">T<span>L</span></span><span class="brand-text">TAESCH LABS <b>/ GAMES</b></span></a>
+        <a class="header-link" href="#games">Explore games <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-glow" aria-hidden="true"></div>
+          <div class="hero-content">
+            <p class="kicker"><span class="live-dot"></span> TAESCH LABS ARCADE</p>
+            <h1 id="hero-title">Your games.<br /><span>Your place.</span></h1>
+            <p class="hero-subtitle">Everything we’ve built to play, all in one spot. Pick a game and get into it.</p>
+            <a class="hero-cta" href="#games">Browse the shelf <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-side" aria-hidden="true"><span>01 / PLAY</span><div class="side-line"></div><span>MORE TO COME</span></div>
+          <div class="hero-bottom" aria-hidden="true"><span>BUILT FOR PLAY</span><span>↓ SCROLL TO EXPLORE</span></div>
+        </section>
+
+        <section class="games-section" id="games" aria-labelledby="games-title">
+          <div class="section-topline"><span>01 — THE COLLECTION</span><span id="game-count"></span></div>
+          <div class="section-heading"><h2 id="games-title">The game shelf<span class="heading-period">.</span></h2><p>Pick up where you left off—or start something new.</p></div>
+          <div class="game-grid" id="game-grid"></div>
+          <div class="shelf-note"><span class="note-icon" aria-hidden="true">+</span><div><strong>More on the way</strong><p>New games will show up here as we build them.</p></div></div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span>© <span id="year"></span> TAESCH LABS</span><span>MADE TO PLAY.</span></footer>
+    </div>
+  </body>
+</html>
