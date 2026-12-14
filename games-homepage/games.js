@@ -8,5 +8,13 @@ window.TAESCH_GAMES = [
     image: "critter-convoy-gameplay.png",
     category: "Puzzle / Strategy",
     detail: "6 realms · 30 challenges"
+  },
+  {
+    name: "Sonar",
+    description: "Track the other crew through island waters and outmaneuver their submarine. Share a room code to play together.",
+    url: "https://sonar.taeschlabs.com/",
+    image: "sonar-gameplay.png",
+    category: "Multiplayer / Strategy",
+    detail: "2 or 4 devices \u00b7 No account needed"
   }
 ];
