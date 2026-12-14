@@ -4,7 +4,7 @@ window.TAESCH_GAMES = [
   {
     name: "Critter Convoy",
     description: "Guide your convoy through six realms and thirty challenges. Go solo or play with friends.",
-    url: "https://critters.taeschlabs.com/",
+    url: "https://games.taeschlabs.com/critter/",
     image: "critter-convoy-gameplay.png",
     category: "Puzzle / Strategy",
     detail: "6 realms · 30 challenges"
@@ -12,7 +12,7 @@ window.TAESCH_GAMES = [
   {
     name: "Sonar",
     description: "Track the other crew through island waters and outmaneuver their submarine. Share a room code to play together.",
-    url: "https://sonar.taeschlabs.com/",
+    url: "https://games.taeschlabs.com/sonar/",
     image: "sonar-gameplay.png",
     category: "Multiplayer / Strategy",
     detail: "2 or 4 devices \u00b7 No account needed"
