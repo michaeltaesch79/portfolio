@@ -16,5 +16,13 @@ window.TAESCH_GAMES = [
     image: "sonar-gameplay.png",
     category: "Multiplayer / Strategy",
     detail: "2 or 4 devices \u00b7 No account needed"
+  },
+  {
+    name: "Impostor",
+    description: "Give a clue without giving away the secret word. Listen for the odd one out, then vote with your crew.",
+    url: "https://games.taeschlabs.com/impostor/",
+    image: "impostor-gameplay.png",
+    category: "Party / Social deduction",
+    detail: "3+ players \u00b7 Online or pass-and-play"
   }
 ];
