@@ -24,5 +24,13 @@ window.TAESCH_GAMES = [
     image: "impostor-gameplay.png",
     category: "Party / Social deduction",
     detail: "3+ players \u00b7 Online or pass-and-play"
+  },
+  {
+    name: "DnD.ai",
+    description: "Choose a world and create a hero. Roll the dice and see how an AI dungeon master responds to your choices.",
+    url: "https://games.taeschlabs.com/dnd/",
+    image: "dnd-cover.png",
+    category: "Role-playing / Adventure",
+    detail: "Saved on this device · Shared daily AI limits"
   }
 ];
